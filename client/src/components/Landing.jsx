@@ -172,14 +172,14 @@ const Landing = () => {
                 type="email"
                 placeholder="Email Address"
                 className="w-full p-2 md:p-3 mb-3 bg-gray-300 text-black border border-gray-300 
-        rounded focus:outline-none focus:border-black"
+        rounded focus:outline-none focus:border-black placeholder:text-sm"
               />
 
               <input
                 type="password"
                 placeholder="Password"
                 className="w-full p-2 md:p-3 mb-3 bg-gray-300 text-black border border-gray-300 
-        rounded focus:outline-none focus:border-black"
+        rounded focus:outline-none focus:border-black placeholder:text-sm"
               />
 
               <button className="w-full bg-black py-2 md:py-3 text-white font-semibold rounded mb-3 hover:bg-[#161616] transition">
@@ -189,7 +189,7 @@ const Landing = () => {
               <p className="text-gray-600 text-sm text-center">
                 New to Netflix?{" "}
                 <span className="text-black font-semibold cursor-pointer hover:underline" onClick={handleRegister}>
-                  Sign up now
+                  Sign up
                 </span>
               </p>
             </div>
@@ -222,28 +222,28 @@ const Landing = () => {
                 type="text"
                 placeholder="Username"
                 className="w-full p-2 md:p-3 mb-3 bg-gray-300 text-black border border-gray-300 
-        rounded focus:outline-none focus:border-black"
+        rounded focus:outline-none focus:border-black placeholder:text-sm"
               />
 
               <input
                 type="email"
                 placeholder="Email Address"
                 className="w-full p-2 md:p-3 mb-3 bg-gray-300 text-black border border-gray-300 
-        rounded focus:outline-none focus:border-black"
+        rounded focus:outline-none focus:border-black placeholder:text-sm"
               />
 
               <input
                 type="password"
                 placeholder="Password"
                 className="w-full p-2 md:p-3 mb-3 bg-gray-300 text-black border border-gray-300 
-        rounded focus:outline-none focus:border-black"
+        rounded focus:outline-none focus:border-black placeholder:text-sm"
               />
 
               <input
                 type="password"
                 placeholder="Confirm Password"
                 className="w-full p-2 md:p-3 mb-3 bg-gray-300 text-black border border-gray-300 
-        rounded focus:outline-none focus:border-black"
+        rounded focus:outline-none focus:border-black placeholder:text-sm"
               />
 
               <button className="w-full bg-black py-2 md:py-3 text-white font-semibold rounded mb-3 hover:bg-[#161616] transition">
@@ -253,7 +253,7 @@ const Landing = () => {
               <p className="text-gray-600 text-sm text-center">
                 Already have an account?{" "}
                 <span className="text-black font-semibold cursor-pointer hover:underline" onClick={handleSignIn}>
-                  Sign in now
+                  Sign in
                 </span>
               </p>
             </div>
@@ -263,7 +263,7 @@ const Landing = () => {
 
 
       <section className="relative z-20 bg-black text-white px-4 md:px-[8%] py-10 md:py-16">
-        <h1 className="text-xl md:text-[28px] font-bold mb-5 md:mb-6 text-left">
+        <h1 className="text-xl md:text-[24px] font-medium mb-5 md:mb-6 text-left">
           Trending Now
         </h1>
 
@@ -284,17 +284,17 @@ const Landing = () => {
       </section>
 
       <section className="bg-black text-white px-4 md:px-[8%] py-12 md:py-16 text-center">
-        <h1 className="text-xl md:text-[32px] font-bold mb-8 md:mb-10 text-left">
+        <h1 className="text-xl md:text-[24px] font-medium mb-8 md:mb-10 text-left">
           More reasons to join
         </h1>
 
-        <div className="  grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
           {moreReasons.map((item, i) => (
             <div
               key={i}
               className="flex-1 min-w-[100%] sm:min-w-[45%] lg:min-w-[22%] bg-gradient-to-r from-[#414345] to-[#232526] rounded-xl p-6 md:p-6 text-left h-auto md:h-[270px] transition hover:-translate-y-1 hover:shadow-lg"
             >
-              <h2 className="text-xl md:text-2xl font-bold mb-2 md:mb-3">
+              <h2 className="text-xl md:text-[24px] font-bold mb-2 md:mb-3">
                 {item.title}
               </h2>
               <h4 className="text-gray-300 text-sm md:text-base leading-relaxed">
@@ -306,14 +306,14 @@ const Landing = () => {
       </section>
 
       <section className="bg-black text-white py-12 px-4 md:px-[8%]">
-        <h2 className="text-xl md:text-[32px] font-bold text-left mb-8">
+        <h2 className="text-xl md:text-[24px] font-medium text-left mb-8">
           Frequently Asked Questions
         </h2>
 
         <div className="max-w-7xl mx-auto space-y-2">
           {faqs.map((faq, index) => (
             <details key={index} className="bg-[#222831] p-5 md:p-6 hover:bg-[#323a46] transition ease-in duration-100">
-              <summary className="cursor-pointer text-lg font-semibold md:text-2xl">
+              <summary className="cursor-pointer text-lg md:text-2xl">
                 {faq.question}
               </summary>
               <p className="mt-2 text-gray-300 text-sm md:text-xl">
